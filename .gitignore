@@ -1,0 +1,6 @@
+.env
+.DS_Store
+
+# Локальные данные Docker не должны попадать в репозиторий.
+postgres_data/
+minio_data/
